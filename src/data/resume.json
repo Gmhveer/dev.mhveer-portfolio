@@ -1,0 +1,347 @@
+{
+  "basics": {
+    "firstName": "Mahavir",
+    "lastName": "Kumar",
+    "role": "Senior Full-Stack Developer",
+    "tagline": "Robust Backends. Beautiful Frontends.",
+    "intro": "I design, build and ship web applications with React, Angular, Node.js and MongoDB, from RESTful APIs and payment workflows to AWS deployments and CI/CD.",
+    "summary": "Senior Full Stack Developer with 7 years of experience designing, developing, and deploying web applications using React.js, Angular, JavaScript, TypeScript, Node.js, Express.js, and MongoDB. Experienced in building RESTful APIs, integrating third-party services, implementing authentication and payment workflows, and supporting AWS deployments and CI/CD. Project experience spans insurance, fintech, SaaS, and startup-support platforms, with a focus on maintainable code, performance, security, and cross-functional delivery.",
+    "bio": [
+      "I'm a Senior Full-Stack Developer with 7 years of experience designing, developing and deploying web applications with React.js, Angular, TypeScript, Node.js, Express.js and MongoDB.",
+      "I build RESTful APIs, integrate third-party services, implement authentication and payment workflows, and support AWS deployments and CI/CD, with a focus on maintainable code, performance, security and cross-functional delivery."
+    ],
+    "yearsExperience": 7,
+    "focus": "MEAN · MERN",
+    "domains": [
+      "Insurance",
+      "FinTech",
+      "SaaS",
+      "Government",
+      "Startup",
+      "Crypto",
+      "Accounting",
+      "Custom business applications"
+    ],
+    "location": "Abohar, Punjab",
+    "country": "India",
+    "email": "itsmhveer@gmail.com",
+    "phone": "9888682139",
+    "profiles": [
+      {
+        "network": "whatsapp",
+        "label": "WhatsApp",
+        "url": "https://wa.me/919888682139"
+      },
+      {
+        "network": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/mhveer"
+      },
+      {
+        "network": "github",
+        "label": "GitHub",
+        "url": "https://github.com/Gmhveer"
+      },
+      {
+        "network": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/m_h_veer"
+      },
+      {
+        "network": "facebook",
+        "label": "Facebook",
+        "url": "https://www.facebook.com/Mhveer.G"
+      },
+      {
+        "network": "twitter",
+        "label": "Twitter / X",
+        "url": "https://x.com/itsmhveer"
+      },
+      {
+        "network": "reddit",
+        "label": "Reddit",
+        "url": "https://www.reddit.com/user/itsmhveer"
+      }
+    ],
+    "languages": [
+      "English",
+      "Punjabi",
+      "Hindi"
+    ]
+  },
+  "skills": [
+    {
+      "key": "frontend",
+      "group": "Frontend",
+      "icon": "react",
+      "color": "#61DAFB",
+      "items": [
+        "React.js",
+        "Angular",
+        "JavaScript",
+        "TypeScript",
+        "HTML5",
+        "CSS3",
+        "Bootstrap",
+        "Tailwind CSS",
+        "RxJS"
+      ]
+    },
+    {
+      "key": "backend",
+      "group": "Backend",
+      "icon": "node",
+      "color": "#FF5A00",
+      "primary": true,
+      "items": [
+        "Node.js",
+        "Express.js",
+        "RESTful APIs",
+        "Authentication & Authorization",
+        "API Integrations"
+      ]
+    },
+    {
+      "key": "databases",
+      "group": "Databases",
+      "icon": "database",
+      "color": "#47A248",
+      "items": [
+        "MongoDB",
+        "MySQL"
+      ]
+    },
+    {
+      "key": "cloud",
+      "group": "Cloud & Delivery",
+      "icon": "aws",
+      "color": "#FF9900",
+      "items": [
+        "AWS",
+        "CI/CD",
+        "Git"
+      ]
+    },
+    {
+      "key": "architecture",
+      "group": "Architecture & Practices",
+      "icon": "architecture",
+      "color": "#818CF8",
+      "items": [
+        "MEAN",
+        "MERN",
+        "Microservices",
+        "3-tier architecture",
+        "Performance Optimization",
+        "Code Reviews",
+        "Jira"
+      ]
+    },
+    {
+      "key": "additional",
+      "group": "Additional",
+      "icon": "blockchain",
+      "color": "#FBBF24",
+      "items": [
+        "Blockchain integration",
+        "Payment Gateway Integration",
+        "KYC/OVD workflows"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Senior Full Stack Developer",
+      "company": "SparkWhiz Infotech",
+      "start": "2025-06",
+      "end": null,
+      "highlights": [
+        "Develop responsive web interfaces using React, Angular, JavaScript, HTML, CSS, Bootstrap and Tailwind.",
+        "Build and enhance backend services and RESTful APIs using Node.js and Express.js.",
+        "Design and optimize MongoDB and MySQL data models and queries to support data integrity and application performance.",
+        "Integrate third-party APIs and implement authentication and authorization mechanisms.",
+        "Deploy and maintain applications on AWS, supporting CI/CD workflows for builds, testing, and releases.",
+        "Collaborate with UI/UX, QA, and product teams; participate in code reviews, debugging, and performance improvements."
+      ],
+      "tags": [
+        "React",
+        "Angular",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "MySQL",
+        "AWS",
+        "CI/CD"
+      ]
+    },
+    {
+      "role": "Senior Full Stack Developer",
+      "company": "Onclick Innovations Pvt. Ltd.",
+      "start": "2019-07",
+      "end": "2024-09",
+      "highlights": [
+        "Developed and maintained web applications using the MEAN and MERN stacks, following established coding standards and design practices.",
+        "Delivered application features and Progressive Web App (PWA) capabilities to improve usability and support offline experiences.",
+        "Built and maintained frontend components and backend APIs, translating business requirements and UI/UX designs into working features.",
+        "Investigated defects and performance bottlenecks, conducted code reviews, and contributed to refactoring and technical-debt reduction.",
+        "Supported CI/CD pipelines, Git workflows, sprint planning, and delivery coordination using Jira and team collaboration practices."
+      ],
+      "tags": [
+        "MEAN",
+        "MERN",
+        "PWA",
+        "Git",
+        "Jira"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "key": "simpli-insure",
+      "title": "Simpli Insure",
+      "category": "Insurance Platform",
+      "summary": "Insurance platform supporting motor, life, and health insurance journeys.",
+      "stack": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB"
+      ],
+      "highlights": [
+        "Integrated health insurance providers including Reliance, Care, Digit, and Kotak.",
+        "Developed and optimized APIs for policy purchase and renewal workflows, KYC/OVD verification, payment processing, and policy generation/distribution."
+      ],
+      "website": "https://simpliinsure.com",
+      "preview": "ecommerce"
+    },
+    {
+      "key": "startup-stairs",
+      "title": "Startup Stairs",
+      "category": "Startup Support Platform",
+      "summary": "Startup support platform for programs including Dronthon, Business School, and Acceleration Program.",
+      "stack": [
+        "Frontend",
+        "Backend"
+      ],
+      "highlights": [
+        "Developed admin dashboards for program teams and Super Admin to manage leads, review applications, update statuses, approve or reject entries, and send invitations."
+      ],
+      "website": "https://startupstairs.in",
+      "preview": "apps"
+    },
+    {
+      "key": "seva-sankalp",
+      "title": "Seva Sankalp",
+      "category": "Government Startup Initiative",
+      "summary": "Haryana initiative connecting aspiring entrepreneurs and startup founders with district-level Ideathons and Masterclasses.",
+      "stack": [
+        "Frontend",
+        "Backend"
+      ],
+      "highlights": [
+        "Developed an admin dashboard to manage leads, user roles and permissions, registrations, and administrative workflows."
+      ],
+      "website": "https://sevasankalp.startupharyana.gov.in",
+      "preview": "apps"
+    },
+    {
+      "key": "payus",
+      "title": "PayUs",
+      "category": "Crypto Payment Platform",
+      "summary": "Cryptocurrency payment platform with wallet, deposit, withdrawal, and merchant payment capabilities.",
+      "stack": [
+        "Angular",
+        "Node.js",
+        "Blockchain",
+        "Microservices"
+      ],
+      "highlights": [
+        "Upgraded the frontend to Angular 13 and worked on two-factor authentication, fiat-to-crypto buy/sell flows, and responsive user journeys.",
+        "Developed deposit and withdrawal modules, integrated payment gateways, and supported blockchain wallet deposit monitoring.",
+        "Contributed to lazy loading, modular architecture, removal of hardcoded secrets, and a microservices/three-tier architecture."
+      ],
+      "website": "https://payus.io",
+      "preview": "saas"
+    },
+    {
+      "key": "fintech-mortgage",
+      "title": "FinTech Mortgage Loan",
+      "category": "FinTech",
+      "summary": "Web application supporting home-loan and finance-loan applications.",
+      "stack": [
+        "Angular",
+        "Node.js",
+        "Express.js",
+        "MongoDB"
+      ],
+      "highlights": [
+        "Implemented encryption and decryption for user and loan data across the application workflow."
+      ],
+      "preview": "ecommerce"
+    },
+    {
+      "key": "floz",
+      "title": "Floz Cost / FlozDesigner",
+      "category": "Construction Project Management · AI",
+      "summary": "Construction project management platform for planning, task allocation, scheduling, and team collaboration.",
+      "stack": [
+        "Full Stack",
+        "AI-enabled"
+      ],
+      "highlights": [
+        "Built onboarding workflows, task assignment and status tracking, project summary dashboards, and responsive UI components.",
+        "Collaborated with cross-functional teams on AI-enabled task allocation features."
+      ],
+      "preview": "apps"
+    },
+    {
+      "key": "sqor",
+      "title": "SQOR",
+      "category": "SaaS Monitoring Platform",
+      "summary": "SaaS tools monitoring platform providing operational insights and analytics.",
+      "stack": [
+        "Angular",
+        "Node.js",
+        "Express.js",
+        "MongoDB"
+      ],
+      "highlights": [
+        "Improved signup and onboarding workflows, implemented in-app, email, and push notifications, and resolved frontend/backend integration issues."
+      ],
+      "website": "https://sqor.ai",
+      "preview": "saas"
+    }
+  ],
+  "additionalProjects": {
+    "names": [
+      "Salonbookin",
+      "Casino Gaming",
+      "Walklib",
+      "Mesha",
+      "AI-Microservice"
+    ],
+    "stack": [
+      "Angular",
+      "React",
+      "Node.js",
+      "JavaScript"
+    ],
+    "summary": "Contributed to appointment and staff-management APIs, secure wallet and transaction APIs, browser activity event tracking, accounting dashboard UI, and Node.js integrations with AI services."
+  },
+  "education": [
+    {
+      "degree": "Master of Computer Applications (MCA)",
+      "institution": "Panjab University",
+      "location": "Chandigarh",
+      "start": "2015-05",
+      "end": "2018-05"
+    },
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "institution": "DAV College",
+      "location": "Abohar",
+      "start": "2012-05",
+      "end": "2015-04"
+    }
+  ]
+}

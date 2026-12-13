@@ -1,7 +1,7 @@
 # dev.mhveer — React + Motion + Unlumen UI
 
 A full-stack developer portfolio built with **React 19**, **Vite**, **Tailwind CSS v4**, **Motion** (`motion/react`) and components from **[Unlumen UI](https://ui.unlumen.com/components)**.
-Colours, type and layout follow `full_stack_developer_portfolio.html`, the design reference kept at the project root.
+the design reference kept at the project root.
 
 ## Run it
 
@@ -12,7 +12,7 @@ npm run build     # production build in dist/
 npm run preview   # serve the build
 ```
 
-## Colour reference (from `full_stack_developer_portfolio.html`)
+## Colour reference
 
 | Token | Hex | Tailwind class |
 | --- | --- | --- |
